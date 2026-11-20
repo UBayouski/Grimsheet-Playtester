@@ -7,7 +7,7 @@ Grimsheet Playtester is a Kiro Crew app that replays every Grimsheet level each 
 - Grimsheet, the game: https://github.com/UBayouski/Grimsheet
 - Play it live: https://grimsheet.onrender.com
 
-Grimsheet has five levels. Each has a stored solution and a `minimalInk` (the fewest formula edits that win). Unit tests check the stored solutions, but nobody checks whether a change made a level easier than intended. This app does, and it never writes to the Grimsheet repository.
+Grimsheet has six levels. Each has a stored solution and a `minimalInk` (the stored solution's formula edit count). Unit tests check the stored solutions, but nobody checks whether a change made a level easier than intended. This app does, and it never writes to the Grimsheet repository.
 
 ## What it does
 

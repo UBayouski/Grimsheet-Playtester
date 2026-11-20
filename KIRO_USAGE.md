@@ -271,3 +271,21 @@ What changed because of it:
 - The 65536-byte budget now rests on a measurement, and the level limit with the hunt at its cap is 50.
 - A lucide icon name can never show for an installed app; the app ships its own image.
 - Open: the clipboard check, the approval card options, the credits of a hunt and the dark theme were not recorded; the empty `spike\ui` folder is removed after a restart.
+
+## 2026-11-20 - Review the documentation pass for Grimsheet's sixth level
+
+Surface: CLI
+
+Features: steering
+
+What I asked for: Finish the documentation pass for Grimsheet's sixth level (06-the-audit). The earlier documentation edits (README, brief, product steering, both skills) were made in a separate session outside Kiro and were left uncommitted. I asked Kiro to review them against the facts, search for anything missed, run the offline checks, and make no git writes and no app code changes.
+
+What Kiro did:
+- Reviewed the uncommitted diff sentence by sentence. Level 3's stored solution on Grimsheet `main` has `minimalInk` 1 and one edit, on B14. The description of `minimalInk` as the stored solution's edit count is the same in the README, the brief, the product steering and `skills/play-level/SKILL.md`.
+- Searched the present-tense files for "five levels", "minimalInk 2", "B14 and B15" and "fewest edits". Only history and past-run records matched, and they were left alone.
+- Noticed that Grimsheet `main` still lists five solutions, so the sixth level is not on `main` yet.
+- Ran `npm test` (1359 passed) and `npm run test:all` (all 6 steps passed).
+
+What changed because of it:
+- No repository file changed in this session apart from this entry. The review found nothing to fix in the present-tense files.
+- Open: commit and push, Sync the app in Crew, then check that the next replay lists six levels once `main` has the sixth.

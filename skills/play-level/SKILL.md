@@ -27,7 +27,7 @@ Run Hunt_Info once for each level:
 node SKILL_FOLDER/scripts/hunt-info.mjs --level 02-the-chaser
 ```
 
-It prints the level description from the game and the stored solution. The description comes from the game's own level-info command: title, hint, starting HP, ink, hero, monsters, map and cells. The stored solution is the intended route. It gives minimalInk, the fewest formula edits the intended route needs, and the route itself written as tokens. The description lists only the cells that matter: the rule panel, unlocked or named cells, formulas and cells with more than one character. The plain map tiles are in map. If the description is too large, the script refuses with the reason code level_info_too_large and prints nothing of it.
+It prints the level description from the game and the stored solution. The description comes from the game's own level-info command: title, hint, starting HP, ink, hero, monsters, map and cells. The stored solution is the intended route. It gives minimalInk, the stored solution's formula edit count, and the route itself written as tokens. The description lists only the cells that matter: the rule panel, unlocked or named cells, formulas and cells with more than one character. The plain map tiles are in map. If the description is too large, the script refuses with the reason code level_info_too_large and prints nothing of it.
 
 The current stored routes fit the limits for candidates, so you can send any cell text from them back as it is, in percent form.
 

@@ -16,9 +16,11 @@ Deadline Dec 4, 2026, 2:00 PM PT. Feature freeze Nov 28.
 
 - The developer of a puzzle game, who needs to know two things after every change: do all levels still have their
   intended solution, and has a level become easier than intended.
-- Grimsheet is the real case. Its five levels each have a stored solution with a `minimalInk` (the fewest formula
-  edits needed). A change to the engine or a level file can quietly break a solution, or open a cheaper route that
+- Grimsheet is the real case. Its six levels each have a stored solution with a `minimalInk` (the stored solution's
+  formula edit count). A change to the engine or a level file can quietly break a solution, or open a cheaper route that
   makes a level trivial. Unit tests check the solutions; nobody checks for new cheap routes.
+
+Updated 2026-11-20: Grimsheet added a sixth level, The Audit; the app picks it up from the level list with no change.
 
 The pitch for judges: an agent proposes exploits, and a deterministic engine checks every claim before it is
 recorded. No finding reaches the dashboard unless replaying its action list reproduces it. That keeps the agent's

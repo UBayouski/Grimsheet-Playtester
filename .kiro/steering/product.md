@@ -7,7 +7,7 @@ Hackathon: Kiroween 2026, Best Kiro Crew App bonus, attached to the Grimsheet en
 Deadline Dec 4, 2026, 2:00 PM PT. Feature freeze Nov 28.
 
 ## Who it is for
-The developer of a puzzle game who needs to know after every change: do all levels still have their intended solution, and has a level become easier than intended. Grimsheet (https://github.com/UBayouski/Grimsheet, branch `main`) has five levels, each with a stored solution and a `minimalInk` (fewest formula edits). Unit tests check the solutions; nobody checks for new cheap routes.
+The developer of a puzzle game who needs to know after every change: do all levels still have their intended solution, and has a level become easier than intended. Grimsheet (https://github.com/UBayouski/Grimsheet, branch `main`) has six levels, each with a stored solution and a `minimalInk` (the stored solution's formula edit count). Unit tests check the solutions; nobody checks for new cheap routes.
 
 Pitch: an agent proposes exploits, a deterministic engine checks every claim before it is recorded. No finding reaches the dashboard unless replaying its action list reproduces it.
 
