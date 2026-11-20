@@ -289,3 +289,24 @@ What Kiro did:
 What changed because of it:
 - No repository file changed in this session apart from this entry. The review found nothing to fix in the present-tense files.
 - Open: commit and push, Sync the app in Crew, then check that the next replay lists six levels once `main` has the sixth.
+
+## 2026-11-20 - Screenshot of the dashboard with six levels
+
+Surface: CLI
+
+Features: chat, image reading
+
+What I asked for: Crop my raw capture of the Crew window after replay run-000005 down to the dashboard page, from the "Grimsheet Playtester" heading to the Runs table, with no Crew sidebar, top bar, credit counter or Findings text. Scale it to 1400 px wide, at most 512000 bytes, with margins matching `dashboard-levels.png`. Delete the raw file, add the image to the README's Screenshots section after the first-replay image, and run `npm test`. No git commands.
+
+The two Crew runs of 2026-11-20, as I reported them:
+- Replay run-000005 on Grimsheet commit e627f8e: 6 green of 6, with 06-the-audit new.
+- Hunt hunt-20261120T205749Z on commit 8841809: 3 attempts, all on 06-the-audit; 0 confirmed, 3 rejected (not_won), 0 refusals.
+
+What Kiro did:
+- Measured the page's content rows and columns from the pixels of the raw capture. The heading starts at y 106 and the Runs table ends at y 1779; the Findings heading starts at y 1823. Kiro cropped x 1200 to 2986 and y 78 to 1800, and scaled the crop to 1400 x 1350.
+- The first two saves were wrong: the capture is stored at 144 dpi, and drawing it at that resolution cropped the wrong region. Kiro looked at each saved file, found the faults, and fixed them by cutting the pixels out first and scaling the cut. The final file is 246963 bytes. Kiro checked it by eye: the text is sharp, the left margin is 41 px (42 in `dashboard-levels.png`), and no sidebar, top bar or Findings text remains.
+- Deleted the raw capture and added the image to the README with alt text and the given caption. The five earlier images and their 2026-11-08 date line were left as they were.
+- Ran `npm test`: 43 files, 1359 tests passed, including the README image-link test.
+
+What changed because of it:
+- The README shows the sixth level picked up with no app change, next to the first replay's five-level image, which stays as history.

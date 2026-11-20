@@ -136,6 +136,10 @@ Taken on 2026-11-08 on the Windows 11 machine described above, after the app's o
 
 *The dashboard after the first replay: every level green.*
 
+![The dashboard after replay run-000005: the last replay on commit e627f8e, the replay job, six green level cards including the new 06-the-audit, and the Runs table with five runs](docs/screenshots/dashboard-six-levels.png)
+
+*The dashboard on 2026-11-20, after Grimsheet added a sixth level: six green cards, picked up with no change to this app.*
+
 ![The findings of the first hunt: the counts and the unexpected route on level 02 with its action list and replay command](docs/screenshots/dashboard-findings.png)
 
 *The first hunt's findings, with the level 02 finding. The other two findings are not shown, so that the winning edit of level 03 stays unspoiled.*
